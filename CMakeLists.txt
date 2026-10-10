@@ -207,6 +207,13 @@ include_directories(
 
 add_executable(publish_goallist src/publish_goallist.cpp)
 target_link_libraries(publish_goallist ${catkin_LIBRARIES})
+
+add_executable(aieb_tour_room143 src/aieb_tour_room143.cpp)
+target_link_libraries(aieb_tour_room143 ${catkin_LIBRARIES})
+
+add_executable(aieb_tour_floor1 src/aieb_tour_floor1.cpp)
+target_link_libraries(aieb_tour_floor1 ${catkin_LIBRARIES})
+
 ## Add folders to be run by python nosetests
 # catkin_add_nosetests(test)
 add_executable(tf_broadcaster src/tf_broadcaster.cpp)
