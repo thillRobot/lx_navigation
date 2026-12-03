@@ -111,7 +111,8 @@ int main(int argc, char **argv)
 	      ROS_INFO("waiting for goal to be processed");
 	      //while ((status==0)){
 	      while ((status!=1)){
-		ros::spinOnce();  
+		ros::spinOnce();
+		loop_rate.sleep(); // avoid busy-wait (was using 100% CPU)
 	      }         
 	      ROS_INFO("status: %i\n", status);
 	      
@@ -121,6 +122,7 @@ int main(int argc, char **argv)
 	      ROS_INFO("waiting for goal to be reached");
 	      while (status==1){
 		ros::spinOnce();
+		loop_rate.sleep(); // avoid busy-wait (was using 100% CPU)
 	      }
 	      ROS_INFO("status: %i\n", status);
 
