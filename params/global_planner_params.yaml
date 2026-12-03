@@ -1,4 +1,5 @@
 GlobalPlanner:
-
-  use_dijkstra=False
-  use_grid_path=False 
+  # A* (use_dijkstra: false) + gradient path (use_grid_path: false) often fails with
+  # "Failed to get a plan from potential". Dijkstra + gradient matches the old navfn behavior.
+  use_dijkstra: true
+  use_grid_path: false

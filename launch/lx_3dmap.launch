@@ -74,7 +74,7 @@
 	  <param name="base_local_planner" value="teb_local_planner/TebLocalPlannerROS"/>
 
       <!-- <rosparam file="$(find lx_navigation)/params/teb_planner_params.yaml" command="load" ns="base_local_planner" /> -->
-      <rosparam file="$(find lx_navigation)/params/global_planner_params.yaml" command="load" ns="base_global_planner" />
+      <rosparam file="$(find lx_navigation)/params/global_planner_params.yaml" command="load" />
 
       <rosparam file="$(find lx_navigation)/params/costmap_common_params.yaml" command="load" ns="global_costmap" />
       <rosparam file="$(find lx_navigation)/params/costmap_common_params.yaml" command="load" ns="local_costmap" />

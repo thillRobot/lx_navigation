@@ -6,13 +6,13 @@ scan_filter_chain:
       upper_threshold: 20.0
 
   - name: angle_low
-    type: laser_filters/LaserScanAngularBoundsFilter
+    type: laser_filters/LaserScanAngularBoundsFilterInPlace
     params:
       lower_angle: -2.35
       upper_angle: -2.1
       
   - name: angle_high
-    type: laser_filters/LaserScanAngularBoundsFilter
+    type: laser_filters/LaserScanAngularBoundsFilterInPlace
     params: 
       lower_angle: 2.1
       upper_angle: 2.35  

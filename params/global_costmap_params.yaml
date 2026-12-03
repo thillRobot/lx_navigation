@@ -1,5 +1,6 @@
 global_costmap:
   global_frame: map
   robot_base_frame: base_link
-  update_frequency: 2.0
+  update_frequency: 1.0 # was 2.0; static map, no need to update fast
+  publish_frequency: 0.2 # was 1.0 (from common params); 4000x4000 costmap is ~16 MB per publish
   # static_map: true
