@@ -29,8 +29,8 @@ obstacle_layer:
     laser_scan_sensor:  
         sensor_frame: laser_frame
         data_type: LaserScan
-        # topic: scan_filtered # the filtered scan does not mark the obstacle layer 
-        topic: RosAria/S3Series_1_laserscan # the original scan is marking and clearing
+        topic: scan_filtered # filtered scan (robot body wedges removed); filter chain fixed
+        # topic: RosAria/S3Series_1_laserscan # raw scan, used before the filter chain was fixed
         marking: true
         clearing: true
     point_cloud_sensor: # the sonar sensor is publishing all zeros 

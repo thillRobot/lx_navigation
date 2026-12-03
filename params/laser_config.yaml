@@ -4,6 +4,7 @@ scan_filter_chain:
     params:
       lower_threshold: 0.20
       upper_threshold: 20.0
+      lower_replacement_value: 100000.0 # > range_max so no-return beams stay invalid; default 0.0 counts as a hit at the laser (min allowed is 0)
 
   - name: angle_low
     type: laser_filters/LaserScanAngularBoundsFilterInPlace

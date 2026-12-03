@@ -64,7 +64,7 @@
   <node name="map_server" pkg="map_server" type="map_server" args="$(find lx_navigation)/maps/$(arg map).yaml" />
 
   <!-- MCL LOCALIZATION -->
-  <node name="amcl" pkg="amcl" type="amcl" args="scan:=/RosAria/S3Series_1_laserscan" />
+  <node name="amcl" pkg="amcl" type="amcl" args="scan:=/scan_filtered" />
 
   <!-- NAVIGATION  -->
   <node pkg="move_base" type="move_base" respawn="false" name="move_base" output="screen" args="odom:=/RosAria/pose">

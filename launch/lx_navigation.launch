@@ -43,7 +43,7 @@
 
 
   <!-- TURN ON AMCL -->
-  <node name="amcl" pkg="amcl" type="amcl" args="scan:=/RosAria/S3Series_1_laserscan"  >
+  <node name="amcl" pkg="amcl" type="amcl" args="scan:=/scan_filtered"  >
     <param name="transform_tolerance" value="0.5"/>
   </node>
 
